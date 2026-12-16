@@ -12,17 +12,6 @@ Windows (PowerShell):
     .\venv\Scripts\python -m pip install -r requirements.txt
     .\venv\Scripts\python app.py
 
-Linux / macOS:
-
-    python3 -m venv venv
-    ./venv/bin/python -m pip install -r requirements.txt
-    ./venv/bin/python app.py
-
-Режим у терміналі (matplotlib не потрібен; у Windows замість python3 пишіть py):
-
-    python3 app.py --cli --r0 2.5 --quarantine_eff 50 --output result.csv
-    python3 app.py --help
-
 ## Структура
 - `model.py` — модель SEIRD, методи Ейлера та Рунге-Кутти 4, оцінка похибки.
 - `app.py` — вікно, вкладки з графіками, вибір місця, режим термінала, експорт CSV.
